@@ -1,0 +1,4 @@
+tiketkonser.exe
+*.exe
+data/tiket.txt
+__pycache__/
